@@ -1,0 +1,66 @@
+KAKO DA MENJATE SEMINARE NA SAJTU
+==================================
+
+Sekcija "Seminari i radionice" se puni automatski. Na sajtu je trenutno
+6 primera seminara BEZ datuma (Duboki PEAT, DP4, Integra protokol,
+Svetlosni dah, Kundavaduta, Moć svesne komunikacije) — menjajte ih,
+brišite ili dodajte nove. Kod sajta ne morate da dirate.
+Datum NIJE obavezan: bez datuma piše "Termin po dogovoru".
+Ako upišete datum, seminar se prikazuje sa datumom, a posle tog dana
+sam nestaje sa sajta.
+
+Postoje dva načina. PREPORUKA: način A (menjate sa telefona, bez FTP-a).
+
+
+A) GOOGLE TABELA (najlakše — izmena se vidi na sajtu za 1–5 minuta)
+--------------------------------------------------------------------
+1. Otvorite Google Sheets i napravite novu tabelu.
+2. Fajl → Uvezi → Otpremi → izaberite "seminari-sablon.csv" (nalazi se u ovom paketu).
+   Tabela će imati kolone:
+   naziv | metoda | trajanje | mesto | opis | cena | datum | datum_do | vreme | slobodna_mesta | status | prikazi
+3. Fajl → Deli → Objavi na vebu → izaberite list → format "Vrednosti razdvojene zarezima (.csv)"
+   → Objavi. Kopirajte dobijeni link.
+4. U fajlu index.html pronađite red:
+       var SEMINARI_SHEET = '';
+   i između navodnika nalepite link:
+       var SEMINARI_SHEET = 'https://docs.google.com/spreadsheets/d/e/....../pub?output=csv';
+   Ovo se radi SAMO JEDNOM.
+5. Od tada samo menjate tabelu (dodajete redove, menjate datume, slobodna mesta...).
+
+
+B) FAJL seminari.json (bez Google naloga)
+-----------------------------------------
+Na hostingu, pored index.html, nalazi se fajl seminari.json. Primer jednog seminara:
+
+{
+  "seminari": [
+    {
+      "naziv": "Duboki PEAT",
+      "metoda": "PEAT · Živorad Mihajlović Slavinski",
+      "trajanje": "dva dana",
+      "mesto": "Novi Sad i online",
+      "opis": "Grupni seminar. Preduslovi nisu potrebni."
+    }
+  ]
+}
+
+Između dva seminara stavite zarez. Posle izmene fajl ponovo otpremite na hosting.
+
+
+ZNAČENJE KOLONA
+---------------
+naziv           Naziv seminara (obavezno)
+metoda          Kratak podnaslov, npr. "PEAT · Živorad Mihajlović Slavinski"
+trajanje        npr. dva dana  /  oko dva sata  /  po dogovoru
+datum           NIJE obavezno. Ako se upiše: GGGG-MM-DD, npr. 2026-12-05
+datum_do        Datum završetka za višednevne seminare (može prazno)
+vreme           npr. 10:00 – 18:00
+mesto           npr. Novi Sad  /  Novi Sad i online
+cena            npr. 6.000 din  ili  po dogovoru
+slobodna_mesta  broj; ako je 5 ili manje, prikazuje se "Još X mesta"; 0 = Popunjeno
+status          otvoreno  ili  popunjeno (dugme tada postaje "Lista čekanja")
+opis            1–2 rečenice
+prikazi         ne = privremeno sakrij seminar (prazno ili "da" = prikaži)
+
+Napomena: ako obrišete sve seminare, sajt ponovo prikazuje 6 primera.
+Seminar SA datumom se automatski prijavljuje Google-u kao događaj (SEO — Event).

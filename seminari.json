@@ -1,0 +1,46 @@
+{
+  "seminari": [
+    {
+      "naziv": "Duboki PEAT",
+      "metoda": "PEAT · Živorad Mihajlović Slavinski",
+      "trajanje": "dva dana",
+      "mesto": "Novi Sad i online",
+      "opis": "Grupni seminar metoda PEAT — integracija dubokih polariteta u ljudskom biću. Preduslovi nisu potrebni."
+    },
+    {
+      "naziv": "DP4 — Dubinski PEAT Četvrti Nivo",
+      "metoda": "Spiritualna Tehnologija",
+      "trajanje": "po dogovoru",
+      "mesto": "Novi Sad i online",
+      "opis": "Seminar metoda koji neutrališe suprotnosti u svesti za 15 do 30 minuta. Uslov: završen PEAT seminar."
+    },
+    {
+      "naziv": "Integra protokol",
+      "metoda": "Sistem Vladimira Stojakovića",
+      "trajanje": "po dogovoru",
+      "mesto": "Novi Sad i online",
+      "opis": "Osnovni, Standardni i Napredni Metod — rad sa unutrašnjim konfliktima, traumama i negativnim verovanjima."
+    },
+    {
+      "naziv": "Svetlosni dah",
+      "metoda": "Transdimenzionalno disanje",
+      "trajanje": "oko dva sata",
+      "mesto": "Novi Sad",
+      "opis": "Grupno, svesno, povezano disanje za isceljenje i integraciju ličnosti. Preduslovi nisu potrebni."
+    },
+    {
+      "naziv": "Kundavaduta — od katarze do tišine",
+      "metoda": "Grupni seminar u dva dela",
+      "trajanje": "po dogovoru",
+      "mesto": "Novi Sad",
+      "opis": "Osho meditacije, Intenziv Gnoze, Svetlosni Dah i Sunjata — do osećaja JA JESAM. Preduslovi nisu potrebni."
+    },
+    {
+      "naziv": "Moć svesne komunikacije",
+      "metoda": "Kurs — Igor Pribić i Boban Stojanov",
+      "trajanje": "dva dana",
+      "mesto": "Novi Sad i online",
+      "opis": "Kurs sa vežbama i praktičnim primerima — bolja komunikacija u poslu, pregovorima i svakodnevnom životu."
+    }
+  ]
+}
