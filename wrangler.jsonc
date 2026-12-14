@@ -8,6 +8,10 @@
   "compatibility_date": "2025-06-01",
   "main": "src/worker.js",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "spiritualnetehnologije.rs", "custom_domain": true },
+    { "pattern": "www.spiritualnetehnologije.rs", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
