@@ -1,6 +1,17 @@
 {
   "seminari": [
     {
+      "naziv": "Dvodnevni seminar za PEAT procesora",
+      "metoda": "PEAT · Bazični PEAT, Dubinski PEAT i DP2",
+      "trajanje": "dva dana",
+      "datum": "2027-01-23",
+      "datum_do": "2027-01-24",
+      "vreme": "10:00 – 18:00",
+      "mesto": "Beograd",
+      "cena": "240 €",
+      "opis": "Naučite PEAT na sebi i na drugima. Preduslovi nisu potrebni. Tačnu adresu dobijate po uplati."
+    },
+    {
       "naziv": "Duboki PEAT",
       "metoda": "PEAT · Živorad Mihajlović Slavinski",
       "trajanje": "dva dana",
@@ -26,14 +37,7 @@
       "metoda": "Transdimenzionalno disanje",
       "trajanje": "oko dva sata",
       "mesto": "Novi Sad",
-      "opis": "Grupno, svesno, povezano disanje za isceljenje i integraciju ličnosti. Preduslovi nisu potrebni."
-    },
-    {
-      "naziv": "Kundavaduta — od katarze do tišine",
-      "metoda": "Grupni seminar u dva dela",
-      "trajanje": "po dogovoru",
-      "mesto": "Novi Sad",
-      "opis": "Osho meditacije, Intenziv Gnoze, Svetlosni Dah i Sunjata — do osećaja JA JESAM. Preduslovi nisu potrebni."
+      "opis": "Grupno, svesno, povezano disanje za isceljenje i integraciju ličnosti. Preduslov: da niste lečeni na psihijatriji i da niste u završnim mesecima trudnoće."
     },
     {
       "naziv": "Moć svesne komunikacije",

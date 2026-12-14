@@ -2,8 +2,8 @@ KAKO DA MENJATE SEMINARE NA SAJTU
 ==================================
 
 Sekcija "Seminari i radionice" se puni automatski. Na sajtu je trenutno
-6 primera seminara BEZ datuma (Duboki PEAT, DP4, Integra protokol,
-Svetlosni dah, Kundavaduta, Moć svesne komunikacije) — menjajte ih,
+5 primera seminara BEZ datuma (Duboki PEAT, DP4, Integra protokol,
+Svetlosni dah, Moć svesne komunikacije) — menjajte ih,
 brišite ili dodajte nove. Kod sajta ne morate da dirate.
 Datum NIJE obavezan: bez datuma piše "Termin po dogovoru".
 Ako upišete datum, seminar se prikazuje sa datumom, a posle tog dana
@@ -62,5 +62,5 @@ status          otvoreno  ili  popunjeno (dugme tada postaje "Lista čekanja")
 opis            1–2 rečenice
 prikazi         ne = privremeno sakrij seminar (prazno ili "da" = prikaži)
 
-Napomena: ako obrišete sve seminare, sajt ponovo prikazuje 6 primera.
+Napomena: ako obrišete sve seminare, sajt ponovo prikazuje 5 primera.
 Seminar SA datumom se automatski prijavljuje Google-u kao događaj (SEO — Event).
