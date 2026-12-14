@@ -322,6 +322,6 @@ d.getElementById('nfPopBtn').addEventListener('click',open);var o=d.getElementBy
 d.getElementById('nfPopX').addEventListener('click',function(){pop.classList.remove('show');g(S,'ip-nf-pop','x');setTimeout(function(){pop.hidden=true},700)});
 if(location.hash==='#obavestenja-prijava')setTimeout(open,600);
 if(g(LS,'ip-nf-done')||g(S,'ip-nf-pop')==='x')return;
-var NEED=45,iv=setInterval(function(){if(d.hidden)return;var t=(+g(S,'ip-nf-t')||0)+5;g(S,'ip-nf-t',String(t));if(t<NEED)return;
+var NEED=20,iv=setInterval(function(){if(d.hidden)return;var t=(+g(S,'ip-nf-t')||0)+5;g(S,'ip-nf-t',String(t));if(t<NEED)return;
 var sp=d.getElementById('semiPop'),sd=d.getElementById('semiDlg'),busy=(sp&&!sp.hidden&&sp.classList.contains('show'))||(sd&&sd.open)||dlg.open||(d.activeElement&&/INPUT|TEXTAREA|SELECT/.test(d.activeElement.tagName));
 if(busy)return;clearInterval(iv);pop.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){pop.classList.add('show')})})},5000)})();</script></body></html><script async="" data-app-host="app.netlify.com" data-netlify-site-id="0ab09511-af3e-4eef-ac5e-556931ef2eff" data-nf-variant="owner-private" src="/.netlify/scripts/hud?variant=owner-private"></script>
