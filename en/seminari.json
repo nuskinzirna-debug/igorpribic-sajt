@@ -1,0 +1,50 @@
+{
+  "seminari": [
+    {
+      "naziv": "Two-day seminar for PEAT processors",
+      "metoda": "PEAT · Basic PEAT, Deep PEAT and DP2",
+      "trajanje": "two days",
+      "datum": "2027-01-23",
+      "datum_do": "2027-01-24",
+      "vreme": "10:00 – 18:00",
+      "mesto": "Belgrade",
+      "cena": "€240",
+      "opis": "Learn PEAT for yourself and for others. No prerequisites. You receive the exact address after payment."
+    },
+    {
+      "naziv": "Deep PEAT",
+      "metoda": "PEAT · Živorad Mihajlović Slavinski",
+      "trajanje": "two days",
+      "mesto": "Novi Sad and online",
+      "opis": "Group seminar of the PEAT method — integrating deep polarities in the human being. No prerequisites."
+    },
+    {
+      "naziv": "DP4 — Deep PEAT Fourth Level",
+      "metoda": "Spiritual Technology",
+      "trajanje": "by arrangement",
+      "mesto": "Novi Sad and online",
+      "opis": "Seminar of the method that neutralises opposites in consciousness in 10 to 30 minutes. No prerequisites."
+    },
+    {
+      "naziv": "Integra Protocol",
+      "metoda": "The system of Vladimir Stojaković",
+      "trajanje": "by arrangement",
+      "mesto": "Novi Sad and online",
+      "opis": "Basic, Standard and Advanced Method — working with inner conflicts, traumas and negative beliefs."
+    },
+    {
+      "naziv": "Light Breath",
+      "metoda": "Transdimensional breathing",
+      "trajanje": "about two hours",
+      "mesto": "Novi Sad",
+      "opis": "Group, conscious, connected breathing for healing and the integration of the personality. Prerequisite: that you have not been treated in psychiatry and are not in the final months of pregnancy."
+    },
+    {
+      "naziv": "The Power of Conscious Communication",
+      "metoda": "Course — Igor Pribić and Boban Stojanov",
+      "trajanje": "two days",
+      "mesto": "Novi Sad and online",
+      "opis": "A course with exercises and practical examples — better communication at work, in negotiations and in everyday life."
+    }
+  ]
+}
