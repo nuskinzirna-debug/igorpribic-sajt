@@ -1,0 +1,11 @@
+.git
+.github
+src
+wrangler.jsonc
+.assetsignore
+README.md
+node_modules
+package.json
+package-lock.json
+netlify.toml
+.gitignore
