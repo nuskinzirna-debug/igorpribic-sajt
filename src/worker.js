@@ -24,6 +24,7 @@ export default {
       if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
       return forma(request, env);
     }
+    if (/\.(mp4|webm|m4v)$/i.test(url.pathname)) return media(request, env);
     return env.ASSETS.fetch(request);
   }
 };
@@ -80,4 +81,31 @@ function mime({ from, to, replyTo, subject, body }) {
 }
 function json(o, status = 200) {
   return new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+}
+
+// Video: iPhone (Safari) csak akkor játssza le, ha a szerver Range-kérésre 206-tal válaszol.
+async function media(request, env) {
+  const range = request.headers.get("range");
+  const plain = new Request(request.url, { method: "GET" });
+  const res = await env.ASSETS.fetch(plain);
+  if (!res.ok) return res;
+  const h = new Headers(res.headers);
+  h.set("Accept-Ranges", "bytes");
+  if (!range) {
+    if (request.method === "HEAD") return new Response(null, { status: 200, headers: h });
+    return new Response(res.body, { status: 200, headers: h });
+  }
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  const m = /bytes=(\d*)-(\d*)/.exec(range);
+  let start, end;
+  if (m && m[1] === "" && m[2] !== "") { start = Math.max(0, size - +m[2]); end = size - 1; }
+  else if (m) { start = +m[1]; end = m[2] === "" ? size - 1 : Math.min(+m[2], size - 1); }
+  if (!m || start > end || start >= size) {
+    h.set("Content-Range", "bytes */" + size); h.delete("Content-Length");
+    return new Response(null, { status: 416, headers: h });
+  }
+  h.set("Content-Range", "bytes " + start + "-" + end + "/" + size);
+  h.set("Content-Length", String(end - start + 1));
+  return new Response(request.method === "HEAD" ? null : buf.slice(start, end + 1), { status: 206, headers: h });
 }
