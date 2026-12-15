@@ -1,0 +1,24 @@
+// Igor Pribić — sajt na Cloudflare-u (worker "igorpribic").
+// - fajlovi sajta su u korenu repozitorijuma (index.html, cir/, en/, assets/ ...)
+// - src/worker.js : prima forme (/api/forma) i šalje ih e-mailom Igoru
+// Domen: spiritualnetehnologije.rs i www.spiritualnetehnologije.rs
+{
+  "name": "igorpribic",
+  "account_id": "67e7c4c0cc964285bbf9bbb3a2686454",
+  "compatibility_date": "2025-06-01",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "spiritualnetehnologije.rs", "custom_domain": true },
+    { "pattern": "www.spiritualnetehnologije.rs", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": { "FORM_TO": "pribic.igor@gmail.com" },
+  "send_email": [
+    { "name": "MAILER", "destination_address": "pribic.igor@gmail.com" }
+  ]
+}
