@@ -24,7 +24,7 @@ export default {
       if (request.method !== "POST") return json({ ok: false, error: "method" }, 405);
       return forma(request, env);
     }
-    if (/\.(mp4|webm|m4v)$/i.test(url.pathname)) return media(request, env);
+    if (/\.(mp4|webm|m4v|mp3)$/i.test(url.pathname)) return media(request, env);
     return env.ASSETS.fetch(request);
   }
 };
