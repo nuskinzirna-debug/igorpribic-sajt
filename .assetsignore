@@ -10,3 +10,5 @@ package-lock.json
 netlify.toml
 .gitignore
 .wrangler
+uputstvo-seminari.txt
+seminari-sablon.csv
