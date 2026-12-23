@@ -16,7 +16,10 @@ const LABELS = { ime: "Ime i prezime", email: "E-mail", telefon: "Telefon", meto
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === "www." + HOST) { url.hostname = HOST; return Response.redirect(url.toString(), 301); }
+    const isWww = url.hostname === "www." + HOST;
+    if (isWww || (url.hostname === HOST && url.protocol === "http:")) {
+      url.hostname = HOST; url.protocol = "https:"; return Response.redirect(url.toString(), 301);
+    }
     if (/^\/(cir\/|en\/)?kundavaduta(\/|$)/.test(url.pathname)) {
       url.pathname = url.pathname.replace(/kundavaduta\/?.*$/, "intenziv-gnoze/"); return Response.redirect(url.toString(), 301);
     }
